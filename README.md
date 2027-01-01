@@ -24,6 +24,9 @@ Building this was an absolute fun, and seeing how much my son uses it made it to
 
 🔗 1 x 18650 Battery Holder: https://s.click.aliexpress.com/e/_c3QKxsLa
 
+🔗 1 x USB Type-C Female Sockethttps://s.click.aliexpress.com/e/_c3SWnffA
+
+
 And a 3D printer to print the enclosure 
 
 
